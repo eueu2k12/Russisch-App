@@ -1,9 +1,9 @@
 # Russisch lernen (Offline-App für Anfänger)
 
-Dateien: `index.html`, `sw.js`, `manifest.webmanifest`, Ordner `icons/`.
+Dateien: `index.html`, `sw.js`, `manifest.webmanifest`.
 
 ## Auf GitHub veröffentlichen
-1. Neues Repository anlegen und alle Dateien hochladen (der Ordner `icons` muss mit).
+1. Neues Repository anlegen und alle Dateien hochladen.
 2. Settings › Pages › Branch `main`, Ordner `/ (root)` › Save.
 3. Die App liegt danach unter `https://DEINNAME.github.io/REPONAME/`.
 
